@@ -18,3 +18,5 @@ python3 -m unittest discover -s .
 ## Review notes
 
 Read `app.py` for the decision logic and `test_app.py` for acceptance examples. Extend the workflow with authenticated integrations, audit storage and stakeholder review before considering production use.
+
+See [WALKTHROUGH.md](WALKTHROUGH.md) for a client presentation, NotebookLM slide outline and optional AI integration setup.
